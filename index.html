@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#fff8f0">
+  <title>Happy Birthday, Torsha!</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div id="progress" class="progress" aria-hidden="true"></div>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+
+  <main>
+    <section id="countdown-screen" class="screen gate-screen" aria-labelledby="countdown-title">
+      <div class="gate-card">
+        <p class="eyebrow">A tiny birthday situation</p>
+        <div class="sparkle-mark" aria-hidden="true">✳</div>
+        <h1 id="countdown-title">Something is<br><em>almost</em> here.</h1>
+        <p class="gate-copy">Locked until 22 Jan, 12:00 AM IST — no peeking, Devi.</p>
+        <div class="countdown" aria-label="Time remaining">
+          <div><strong id="days">---</strong><span>days</span></div>
+          <div><strong id="hours">--</strong><span>hours</span></div>
+          <div><strong id="minutes">--</strong><span>minutes</span></div>
+          <div><strong id="seconds">--</strong><span>seconds</span></div>
+        </div>
+        <p class="tiny-note">The birthday committee (me) has spoken.</p>
+      </div>
+    </section>
+
+    <section id="gift-screen" class="screen hidden">
+      <div class="gate-card">
+        <h1>It’s time.</h1>
+        <p class="gate-copy">Turn your volume up, Devi.</p>
+        <button id="gift-button" class="button" type="button">Open your surprise 🎁</button>
+      </div>
+    </section>
+
+    <section id="cake-screen" class="screen cake-screen hidden" aria-labelledby="cake-title">
+      <div class="cake-card">
+        <p class="eyebrow">The moment has arrived</p>
+        <h1 id="cake-title">One wish. No refunds.</h1>
+        <p class="section-subtitle">Okay, you survived the wait. Blow out the candle before I change my mind.</p>
+        <div class="cake-stage">
+          <div class="cake" role="img" aria-label="A birthday cake with one candle">
+            <div class="candle">
+              <span class="flame" id="flame"></span>
+              <span class="wick"></span>
+            </div>
+            <div class="icing"></div>
+            <div class="cake-top"></div>
+            <div class="cake-middle"></div>
+            <div class="cake-bottom"></div>
+            <div class="plate"></div>
+          </div>
+        </div>
+        <p id="blow-status" class="blow-status" aria-live="polite">Make a wish, then blow toward your mic or tap the button.</p>
+        <div class="cake-actions">
+          <button id="mic-button" class="button button-secondary" type="button">Enable mic</button>
+          <button id="blow-button" class="button" type="button">I blew it out ✨</button>
+        </div>
+        <p class="tiny-note">Mic is optional. Tapping works perfectly, no pressure.</p>
+      </div>
+    </section>
+
+    <section id="birthday-screen" class="hidden">
+      <header class="hero">
+        <p class="eyebrow">22 · 01 · 2027</p>
+        <span class="hero-star" aria-hidden="true">✳</span>
+        <h1>Happy Birthday,<br><em>Torsha!</em></h1>
+        <p class="hero-intro">A little birthday corner for a certified source of chaos.</p>
+        <a class="scroll-cue" href="#letter">Scroll for your extremely important birthday content ↓</a>
+      </header>
+
+      <section id="letter" class="section letter-section">
+        <div class="section-heading">
+          <p class="eyebrow">First things first</p>
+          <h2>A note from your<br><em>favourite person</em> (obviously).</h2>
+        </div>
+        <article class="letter-card">
+          <div class="letter-stamp">FOR<br> TORSHA ♡</div>
+          <h3>Happy Birthday, Torsha!</h3>
+          <p>Wild how you went from looking like a tiny potato in that baby photo to still causing the exact same level of chaos today. Honestly, having you around as my best friend makes even the most boring school days and exam weeks way less painful—even if you do act like a menace half the time.</p>
+          <p>Hope this year gives you good marks, zero drama, and at least one moment where you actually admit I'm right. Don't get too old on us now—Happy Birthday!</p>
+          <span class="letter-doodle" aria-hidden="true">✿</span>
+        </article>
+      </section>
+
+      <section class="section slider-section">
+        <div class="section-heading">
+          <p class="eyebrow">The evidence</p>
+          <h2>Then vs. <em>Now</em></h2>
+          <p class="section-subtitle">A very serious scientific comparison. Obviously.</p>
+        </div>
+        <div class="comparison" id="comparison">
+          <img class="comparison-after" src="./assets/slider/after.webp" alt="Torsha, now" onerror="this.classList.add('image-missing')">
+          <div class="comparison-before-wrap" id="before-wrap">
+            <img src="./assets/slider/before.webp" alt="Torsha as a baby" onerror="this.classList.add('image-missing')">
+          </div>
+          <span class="compare-label label-before">THEN</span>
+          <span class="compare-label label-after">NOW</span>
+          <input id="comparison-range" class="comparison-range" type="range" min="0" max="100" value="50" aria-label="Drag to compare then and now">
+          <span class="slider-handle" id="slider-handle" aria-hidden="true"><span>↔</span></span>
+        </div>
+        <p class="tiny-note">Drag the little handle. The allegations are supported by photographic evidence.</p>
+      </section>
+
+      <section class="section timeline-section">
+        <div class="section-heading">
+          <p class="eyebrow">A highly unofficial archive</p>
+          <h2>Growing <em>up</em></h2>
+          <p class="section-subtitle">Tap each photo to flip it. Historical records may be slightly biased.</p>
+        </div>
+        <article class="polaroid featured-polaroid reveal">
+          <button class="polaroid-inner" type="button" aria-label="Flip baby photo card">
+            <span class="flipper">
+            <span class="polaroid-front">
+              <img src="./assets/timeline/baby.webp" alt="Torsha as a baby" loading="lazy" onerror="this.classList.add('image-missing')">
+              <span class="polaroid-caption">Exhibit A (a few months old)</span>
+            </span>
+            <span class="polaroid-back">
+              <span class="back-label">CASE FILE 001</span>
+              <span>Zero thoughts, full potato energy. Honestly, the character development is questionable.</span>
+              <span class="back-doodle">✿</span>
+            </span>
+            </span>
+          </button>
+        </article>
+        <div id="timeline-groups" class="timeline-groups"></div>
+      </section>
+
+      <section class="section notes-section">
+        <div class="section-heading">
+          <p class="eyebrow">A jar of questionable wisdom</p>
+          <h2>Pull a <em>note</em></h2>
+          <p class="section-subtitle">One tiny message at a time. The jar has boundaries.</p>
+        </div>
+        <div class="note-jar-card">
+          <div class="jar-illustration" aria-hidden="true"><span>♡</span><i>✳</i><b>✿</b></div>
+          <p id="jar-note" class="jar-note" aria-live="polite">Your highly important note is waiting...</p>
+          <button id="pull-note" class="button" type="button">Pull a note</button>
+          <p class="tiny-note">No repeats back-to-back. Unlike your favourite stories.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Important mission</p>
+          <h2>Pop the <em>balloons</em></h2>
+          <p class="section-subtitle">Each one is hiding something about you.</p>
+        </div>
+        <div id="balloons" class="balloons"></div>
+        <p id="balloon-message" class="jar-note" aria-live="polite">0 of 6 popped</p>
+        <button id="balloon-reset" class="button button-secondary centered hidden" type="button">Blow them up again</button>
+      </section>
+
+      <section class="section">
+        <div class="section-heading">
+          <p class="eyebrow">For later</p>
+          <h2>Open <em>when…</em></h2>
+        </div>
+        <div class="envelopes">
+          <details><summary>💌 you're stressed about exams</summary><p>Breathe. Drink water. One chapter at a time. You've survived every exam so far.</p></details>
+          <details><summary>💌 you're bored</summary><p>Text me. I have at least three useless stories ready.</p></details>
+          <details><summary>💌 you're having a bad day</summary><p>Bad days don't get to decide how cool you are. I'm on your side, even when I'm annoying.</p></details>
+          <details><summary>💌 you're annoyed with me</summary><p>Fair. Probably my fault. (This admission expires in five minutes.)</p></details>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-heading">
+          <p class="eyebrow">One more wish</p>
+          <h2>Send it to the <em>sky</em></h2>
+        </div>
+        <div class="note-jar-card wish-card">
+          <input id="wish-input" type="text" maxlength="60" placeholder="Type your wish" aria-label="Your wish">
+          <button id="wish-button" class="button" type="button">Release lantern 🏮</button>
+          <p class="tiny-note">The birthday committee reads every wish 👀</p>
+          <p id="wish-status" class="blow-status" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-heading"><h2>Memory <em>match</em></h2></div>
+        <div id="match-grid" class="match-grid"></div>
+        <p id="match-status" class="blow-status centred-text" aria-live="polite"></p>
+        <button id="match-reset" class="button button-secondary centered" type="button">Shuffle again</button>
+      </section>
+
+      <section class="section">
+        <div class="section-heading">
+          <h2>Birthday <em>coupons</em></h2>
+          <p class="section-subtitle">Tap to claim. The birthday committee is taking notes 👀</p>
+        </div>
+        <div class="coupons">
+          <button class="coupon" type="button">🍫 One chocolate, on me</button>
+          <button class="coupon" type="button">🏆 Win one argument, no debate</button>
+          <button class="coupon" type="button">🎧 One full rant, I only listen</button>
+          <button class="coupon" type="button">📸 One photoshoot, I take the pics</button>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <button id="replay-button" class="button button-secondary" type="button">Relight the candle 🕯️</button>
+        <p>Made with affection, mild roasting, and excellent intentions.</p>
+        <p class="footer-small">Have the best day, Devi. You earned it. <button id="secret-trigger" class="secret-trigger" type="button" aria-label="A tiny secret" title="A tiny secret">✧</button></p>
+      </footer>
+    </section>
+  </main>
+
+  <button id="music-toggle" class="music-toggle hidden" type="button" aria-label="Play background music" title="Music on/off">♫</button>
+  <audio id="birthday-music" src="./assets/music.mp3" preload="auto" loop></audio>
+
+  <div id="secret-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="secret-title">
+    <div class="modal-card">
+      <button id="close-modal" class="modal-close" type="button" aria-label="Close">×</button>
+      <p class="eyebrow">Okay, one sincere moment</p>
+      <h2 id="secret-title">You found it.</h2>
+      <p>Alright, since you actually found the hidden button: jokes aside, I'm really glad you're in my corner. Have the best year ahead, Torsha.</p>
+      <span class="modal-flower" aria-hidden="true">✿</span>
+    </div>
+  </div>
+
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+  <script src="./script.js"></script>
+</body>
+</html>
