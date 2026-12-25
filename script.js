@@ -2,7 +2,7 @@
   "use strict";
 
   // Paste your key from web3forms.com here.
-  const WEB3FORMS_KEY = "YOUR_ACCESS_KEY";
+  const WEB3FORMS_KEY = "f32d1688-28ea-4b69-b424-c337aef80fb2";
 
   function sendToCommittee(subject, message) {
     fetch("https://api.web3forms.com/submit", {
